@@ -1,0 +1,32 @@
+{
+  "synthetic": true,
+  "fetched_from_x": false,
+  "notice": "Fictional posts written for this repository. They are not quotes from any real account.",
+  "circle": "example-builders",
+  "posts": [
+    {
+      "id": "syn-hype",
+      "handle": "ada_example",
+      "text": "Just shipped a thing and it's going to change how everyone posts. You won't believe the engagement. Huge thanks to the community!!! #buildinpublic #AI #viral",
+      "human_tags": ["vague_claim", "engagement_promise", "outcome_boast", "hashtag_pile", "shouty", "missing_concrete"]
+    },
+    {
+      "id": "syn-concrete",
+      "handle": "bao_example",
+      "text": "Released pond-skip 0.3. It exports a CSV of your local notes.",
+      "human_tags": []
+    },
+    {
+      "id": "syn-tags",
+      "handle": "chen_example",
+      "text": "Notes from the week. #one #two #three",
+      "human_tags": ["hashtag_pile"]
+    },
+    {
+      "id": "syn-unmeasured",
+      "handle": "dina_example",
+      "text": "We cut deploy time by rewriting the queue worker. The notes are in the project readme.",
+      "human_tags": ["asks_for_a_source"]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[project]
+name = "x-post-simulator"
+version = "0.1.0"
+description = "Pre-post reviewer and rewriter for X drafts. Does not predict engagement."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "x-post-simulator contributors" }]
+keywords = ["x", "grok", "writing", "review"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+xpost = "x_post_simulator.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

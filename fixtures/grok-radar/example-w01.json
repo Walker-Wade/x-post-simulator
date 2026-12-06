@@ -1,0 +1,28 @@
+{
+  "schema": "xpost.v1",
+  "kind": "reviewed_facts",
+  "id": "example-w01",
+  "week": "2026-W01",
+  "producer": "grok-radar",
+  "engagement_prediction": false,
+  "same_circle_stats": false,
+  "notice": "Public observations for the shared contract. Not private posts. Not a copy of anyone's timeline. The sibling grok-radar tree was not in this environment; this file is the example-w01 shape it should emit.",
+  "facts": [
+    {
+      "id": "w01-cli-flags",
+      "topic": "grok-cli",
+      "statement": "A headless evaluation prompt should pass --disable-web-search. That flag does not by itself turn off X search, so x_search stays on the denylist.",
+      "status": "reviewed",
+      "needs_human_check": true,
+      "evidence": "Public grok-build agent builder behavior. No private post text."
+    },
+    {
+      "id": "w01-no-forecast",
+      "topic": "pre-post-review",
+      "statement": "A simulated review can list claims for a human to check. It cannot rank how a post will travel.",
+      "status": "needs_human_check",
+      "needs_human_check": true,
+      "evidence": "Product rule for x-post-simulator. Not an engagement measurement."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "binary": "grok",
+  "model": "grok-4.7",
+  "extra_disallowed_tools": ["run_terminal_cmd"],
+  "extra_args": ["--no-subagents", "--verbatim"],
+  "always_approve": false
+}

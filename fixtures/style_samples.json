@@ -1,0 +1,8 @@
+{
+  "notice": "Synthetic hour marks from imaginary public style samples. Not engagement, not real accounts.",
+  "samples": [
+    {"id": "style-1", "hour_utc": 1, "source": "public_style_sample"},
+    {"id": "style-2", "hour_utc": 14, "source": "public_style_sample"},
+    {"id": "style-3", "hour_utc": 14, "source": "public_style_sample"}
+  ]
+}
